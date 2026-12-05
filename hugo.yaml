@@ -61,7 +61,7 @@ params:
   # Shown under the bio. Delete a block to hide it.
   interests:
     - Foundations of cryptography
-    - Public-key cryptography
+    - Post-quantum cryptography
     - Applied cryptography
   education:
     - degree: PhD in Computer Science
