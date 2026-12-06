@@ -468,6 +468,9 @@
   year: 2026
   pdf: https://github.com/etairi/shortest-vector-lip/blob/main/SingleExponentialLIP.pdf
   code: https://github.com/etairi/shortest-vector-lip
+  links:
+    - name: VisualProof
+      url: https://visualproof.erkantairi.com/shortest-vector-lip/
   abstract: |
     We give a deterministic algorithm that computes the full isometry coset between two rank-$n$ lattices in $2^{O(n)}\operatorname{poly}(b)$ bit operations, where $b$ is the total bit length of their positive definite rational Gram matrices. When the lattices are isometric, the algorithm returns one isometry and generators for the automorphism group of the first lattice. Building on the generalized isolation lemma of Haviv and Regev [SODA 2014], Aggarwal, Jiang, Li, and Liu [Eprint 2026] obtained the previous best classical bound for decision and search with a randomized algorithm running in $n^{n+o(n)}\operatorname{poly}(b)$ time.
 
@@ -489,6 +492,9 @@
   year: 2026
   eprint: 2026/2180
   code: https://github.com/etairi/geometric-gaussian-lhl
+  links:
+    - name: VisualProof
+      url: https://visualproof.erkantairi.com/geometric-gaussian-lhl/
   abstract: |
     A Gaussian leftover hash lemma (LHL) states that, for a matrix $\mathbf{X}$ with discrete Gaussian columns and a sufficiently wide Gaussian vector $\mathbf{v}$, the product $\mathbf{X}\mathbf{v}$ is close to a discrete Gaussian.  Over the integers this is a classical tool, and Albrecht-Felderhoff-Lai-Lapiha-Woo (EUROCRYPT'26) recently extended it to modules over a number field $K$ of degree $d$. In every version, the lemma rests on two facts about the kernel lattice of $\mathbf{X}$: that $\mathbf{X}$ is surjective, and that the smoothing parameter of the kernel is small.
 
