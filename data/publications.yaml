@@ -462,11 +462,33 @@
 
 # ---- Preprints (no venue) ---------------------------------------------------
 
+- id: lattice-isomorphism
+  title: "Lattice Isomorphism in Single-Exponential Time"
+  authors: [Kaijie Jiang, Erkan Tairi]
+  year: 2026
+  pdf: https://github.com/etairi/shortest-vector-lip/blob/main/SingleExponentialLIP.pdf
+  code: https://github.com/etairi/shortest-vector-lip
+  abstract: |
+    We give a deterministic algorithm that computes the full isometry coset between two rank-$n$ lattices in $2^{O(n)}\operatorname{poly}(b)$ bit operations, where $b$ is the total bit length of their positive definite rational Gram matrices. When the lattices are isometric, the algorithm returns one isometry and generators for the automorphism group of the first lattice. Building on the generalized isolation lemma of Haviv and Regev [SODA 2014], Aggarwal, Jiang, Li, and Liu [Eprint 2026] obtained the previous best classical bound for decision and search with a randomized algorithm running in $n^{n+o(n)}\operatorname{poly}(b)$ time.
+
+    We bypass this isolation step by comparing neighborhoods of shortest vectors defined by a common threshold $s$ on normalized inner products. For a large set of $A$ shortest vectors spanning $d$ dimensions, we consider centers with at least $A^c$ neighbors for an absolute constant $c>0$. Since an $r$-dimensional subspace contains at most $3^r$ shortest vectors, each center and its neighbors span $\Omega(\log A)$ dimensions. The difficulty is that these spans may overlap. We show that either they determine a nonzero proper invariant subspace or we can select them successively, gaining $\Omega(\log A)$ new dimensions at each step until their joint span has dimension at least $d/2$. In the latter case, the images of $O(d/\log A)$ centers determine the target neighborhoods, so there are only $A^{O(d/\log A)}=2^{O(d)}$ image tuples to consider. For each center and possible image, we recursively compare the corresponding inner-product levels and reuse the results across all tuples. To bound repeated branching, we keep the required neighbor count fixed within each range of set sizes. Whenever a recentered level stays in the same range, its threshold $s'$ satisfies $1/s'\ge 1/s+1$. A spherical-code upper bound on $1/s$ limits the number of such steps in each range, giving a single-exponential bound on the total branching from these comparisons.
+
+    Each recursive comparison returns a coset of isometries on one piece. To combine these cosets, we must find the choices of local maps that preserve inner products between different pieces. When we combine isometries of the shortest-vector sets with those of the projected lattices, we must also determine which combinations map one original lattice onto the other. Both tasks require filtering a coset $aG$ of candidate maps that can have factorial size. Given generators of a finite isometry group $G$ of a rank-$n$ reference lattice, we construct a subgroup $H$ of index $2^{O(n)}$ with a faithful permutation action on $O(n)$ points. We encode the inner-product constraints by colored pairs of vectors and the lattice constraint by the sets of Voronoi-relevant vectors. For each coset of $H$ in $G$, we reduce matching these records to canonization on the $O(n)$-point domain. This recovers all compatible maps in compact form in deterministic $2^{O(n)}$ time up to polynomial factors in the input length.
+  bibtex: |
+    @misc{JiaTai26,
+      author = {Kaijie Jiang and Erkan Tairi},
+      title = {Lattice Isomorphism in Single-Exponential Time},
+      howpublished = {Preprint},
+      year = {2026},
+      url = {https://github.com/etairi/shortest-vector-lip/blob/main/SingleExponentialLIP.pdf}
+    }
+
 - id: gaussian-kernel-smoothing
   title: "Gaussian Kernel Lattices and Smoothing Bounds from Theta Integrals"
   authors: [Samed Düzlü, Nihar Gargava, Erkan Tairi]
   year: 2026
   eprint: 2026/2180
+  code: https://github.com/etairi/geometric-gaussian-lhl
   abstract: |
     A Gaussian leftover hash lemma (LHL) states that, for a matrix $\mathbf{X}$ with discrete Gaussian columns and a sufficiently wide Gaussian vector $\mathbf{v}$, the product $\mathbf{X}\mathbf{v}$ is close to a discrete Gaussian.  Over the integers this is a classical tool, and Albrecht-Felderhoff-Lai-Lapiha-Woo (EUROCRYPT'26) recently extended it to modules over a number field $K$ of degree $d$. In every version, the lemma rests on two facts about the kernel lattice of $\mathbf{X}$: that $\mathbf{X}$ is surjective, and that the smoothing parameter of the kernel is small.
 
